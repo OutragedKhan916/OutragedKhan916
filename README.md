@@ -1,5 +1,9 @@
 # 👋 Hi, I'm Adam Serhan
 
+<p align="left">
+  <img src="https://komarev.com/ghpvc/?username=OutragedKhan916&style=for-the-badge" alt="Profile views"/>
+</p>
+
 ## 🎓 Computer Engineering Student
 
 I'm a Computer Engineering student at the American University of Sharjah with interests in software engineering, cybersecurity, and intelligent systems.
@@ -85,21 +89,32 @@ Designed and developed a full-stack e-commerce platform featuring authentication
 
 ---
 
-## 📅 Contribution Calendar
+## 📊 GitHub Stats
 
-![](https://ghchart.rshah.org/39d353/OutragedKhan916)
+<p align="center">
+  <img src="https://github-widgetbox.vercel.app/api/profile?username=OutragedKhan916&data=followers,repositories,stars,commits&theme=dark" alt="Stats Bar"/>
+</p>
+
+<p align="center">
+  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=OutragedKhan916&show_icons=true&locale=en&theme=tokyonight" alt="GitHub Stats"/>
+  <img height="180em" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=OutragedKhan916&theme=transparent" alt="Most Commit Language"/>
+</p>
 
 ---
 
-## 📊 GitHub Stats
+## 📅 Contribution Graph
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=OutragedKhan916\&show_icons=true\&theme=github_dark)
+<p align="center">
+  <img src="https://ssr-contributions-svg.vercel.app/_/OutragedKhan916?chart=3dbar&gap=0.6&scale=2&flatten=2&animation=wave&animation_duration=4&animation_delay=0.06&animation_amplitude=24&animation_frequency=0.1&animation_wave_center=0_3&format=svg&weeks=34&theme=native&dark=true" alt="Contribution Graph"/>
+</p>
 
 ---
 
 ## 🔥 Streak Stats
 
-![GitHub Streak](https://streak-stats.demolab.com?user=OutragedKhan916\&theme=github-dark-blue)
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=OutragedKhan916&theme=tokyonight" alt="GitHub Streak"/>
+</p>
 
 ---
 
