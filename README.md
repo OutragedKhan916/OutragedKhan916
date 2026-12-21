@@ -4,6 +4,10 @@
 </p>
 
 <p align="center">
+  <img src="assets/pfp.png" width="140" alt="Profile picture"/>
+</p>
+
+<p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&pause=1000&color=7AA2F7&center=true&vCenter=true&width=600&lines=Building+secure%2C+scalable+software;Software+Engineering+%E2%80%A2+Cybersecurity+%E2%80%A2+IoT;Turning+ideas+into+real-world+projects" alt="Typing intro"/>
 </p>
 
