@@ -1,10 +1,10 @@
 <!-- ═════════════ HEADER ═════════════ -->
 <p align="center">
-  <img src="assets/header.svg" width="100%" alt="Adam Serhan"/>
+  <img src="header.svg" width="100%" alt="Adam Serhan"/>
 </p>
 
 <p align="center">
-  <img src="pfp.webp" width="140" alt="Profile picture"/>
+  <img src="pfp.png" width="140" alt="Profile picture"/>
 </p>
 
 <p align="center">
@@ -142,5 +142,5 @@ I enjoy understanding how systems work under the hood and turning ideas into pro
 
 <!-- ═════════════ FOOTER ═════════════ -->
 <p align="center">
-  <img src="assets/footer.svg" width="100%" alt="Footer"/>
+  <img src="footer.svg" width="100%" alt="Footer"/>
 </p>
