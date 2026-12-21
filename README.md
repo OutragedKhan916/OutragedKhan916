@@ -4,7 +4,7 @@
 </p>
 
 <p align="center">
-  <img src="pfp.png" width="140" alt="Profile picture"/>
+  <img src="pfp.webp" width="140" alt="Profile picture"/>
 </p>
 
 <p align="center">
