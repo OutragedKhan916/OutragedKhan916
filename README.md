@@ -1,6 +1,6 @@
 <!-- ═════════════ HEADER ═════════════ -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:1a1b27,100:7aa2f7&height=180&section=header&text=Adam%20Serhan&fontSize=48&fontColor=c0caf5&animation=fadeIn&fontAlignY=36&desc=Computer%20Engineering%20Student%20%E2%80%A2%20Software%20%26%20Cybersecurity&descAlignY=58&descSize=16" alt="Adam Serhan"/>
+  <img src="assets/header.svg" width="100%" alt="Adam Serhan"/>
 </p>
 
 <p align="center">
@@ -138,5 +138,5 @@ I enjoy understanding how systems work under the hood and turning ideas into pro
 
 <!-- ═════════════ FOOTER ═════════════ -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:7aa2f7,100:1a1b27&height=100&section=footer" alt="Footer"/>
+  <img src="assets/footer.svg" width="100%" alt="Footer"/>
 </p>
