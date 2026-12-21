@@ -1,16 +1,15 @@
 <!-- ═════════════ HEADER ═════════════ -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:1a1b27,100:7aa2f7&height=180&section=header&text=Adam%20Serhan&fontSize=48&fontColor=c0caf5&animation=fadeIn&fontAlignY=36&desc=Computer%20Engineering%20%40%20AUS%20%E2%80%A2%20Software%20%26%20Cybersecurity&descAlignY=58&descSize=16" alt="Adam Serhan"/>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:1a1b27,100:7aa2f7&height=180&section=header&text=Adam%20Serhan&fontSize=48&fontColor=c0caf5&animation=fadeIn&fontAlignY=36&desc=Computer%20Engineering%20Student%20%E2%80%A2%20Software%20%26%20Cybersecurity&descAlignY=58&descSize=16" alt="Adam Serhan"/>
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&pause=1000&color=7AA2F7&center=true&vCenter=true&width=600&lines=Building+secure%2C+scalable+software;IoT+%E2%80%A2+Full-Stack+%E2%80%A2+Cybersecurity;Founder+%26+President+of+the+AUS+IoT+Club;Open+to+Summer+2027+internships" alt="Typing intro"/>
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&pause=1000&color=7AA2F7&center=true&vCenter=true&width=600&lines=Building+secure%2C+scalable+software;Software+Engineering+%E2%80%A2+Cybersecurity+%E2%80%A2+IoT;Turning+ideas+into+real-world+projects" alt="Typing intro"/>
 </p>
 
 <p align="center">
   <a href="https://www.linkedin.com/in/adamserhan"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
   <a href="https://github.com/OutragedKhan916"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/></a>
-  <a href="https://cse-advising.vercel.app"><img src="https://img.shields.io/badge/Advising_Portal-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Advising Portal"/></a>
   <img src="https://komarev.com/ghpvc/?username=OutragedKhan916&style=for-the-badge&color=7aa2f7&label=PROFILE+VIEWS" alt="Profile views"/>
 </p>
 
@@ -18,26 +17,24 @@
 
 ## 👋 About Me
 
+I'm a **Computer Engineering** student at the **American University of Sharjah** with interests in software engineering, cybersecurity, and intelligent systems.
+
+Beyond coursework, I lead student initiatives as **Founder & President of the IoT Club** and **Activities Coordinator at the Society of Cybersecurity**, organizing technical workshops, hands-on projects, and community events.
+
 <table>
 <tr>
-<td width="55%" valign="top">
+<td width="50%" valign="top">
 
-I'm a **Computer Engineering** student at the **American University of Sharjah** (Class of 2029) who likes understanding how systems work under the hood and turning ideas into real, working software.
-
-I'm into **software engineering**, **cybersecurity** and **intelligent systems**, and I spend a lot of my time building things with hardware too.
-
-🎯 **Looking for:** a Summer 2027 internship in software engineering or cybersecurity (remote or in the UAE).
+- 💻 Focused on Software Engineering & Cybersecurity
+- 🔐 Into AppSec, System Design & Full-Stack Dev
+- 🏗️ Building web apps, IoT systems & dev tools
 
 </td>
-<td width="45%" valign="top">
+<td width="50%" valign="top">
 
-**🏛️ On campus**
-- 🚀 Founder & President, **AUS IoT Club**
-- 🔐 Activities Coordinator, **Society of Cybersecurity**
-- 🧪 Teaching Assistant, **COE421L** lab
-- 🖥️ Student Worker, **IT Department**
-- 🤝 Peer Leader, **Student Leadership Program**
-- 🏅 Member, **Alpha Lambda Delta**
+- 🌱 Learning TypeScript, Next.js & Networking
+- 🤝 Open to collaborating on software & security
+- 🎯 Working toward becoming a well-rounded engineer
 
 </td>
 </tr>
@@ -49,7 +46,7 @@ I'm into **software engineering**, **cybersecurity** and **intelligent systems**
 
 <p align="center">
   <img src="https://skillicons.dev/icons?i=py,cpp,js,ts,react,nextjs,nodejs&theme=dark" alt="Languages and web"/><br/>
-  <img src="https://skillicons.dev/icons?i=postgres,mysql,supabase,vercel,linux,git,github,arduino,opencv&theme=dark" alt="Backend, tools and hardware"/>
+  <img src="https://skillicons.dev/icons?i=postgres,mysql,supabase,vercel,linux,git,github,arduino&theme=dark" alt="Backend, tools and hardware"/>
 </p>
 
 <p align="center">
@@ -57,10 +54,7 @@ I'm into **software engineering**, **cybersecurity** and **intelligent systems**
   <img src="https://img.shields.io/badge/Networking-00599C?style=flat-square&logo=cisco&logoColor=white" alt="Networking"/>
   <img src="https://img.shields.io/badge/Network_Security-FF4B4B?style=flat-square&logo=letsencrypt&logoColor=white" alt="Network Security"/>
   <img src="https://img.shields.io/badge/Secure_Coding-2E8B57?style=flat-square&logo=owasp&logoColor=white" alt="Secure Coding"/>
-  <img src="https://img.shields.io/badge/Spiking_Neural_Nets-7AA2F7?style=flat-square&logo=pytorch&logoColor=white" alt="SNNs"/>
 </p>
-
-<p align="center"><sub>🌱 Currently learning: TypeScript · Next.js · Networking · Secure Development</sub></p>
 
 ---
 
@@ -68,69 +62,32 @@ I'm into **software engineering**, **cybersecurity** and **intelligent systems**
 
 <table>
 <tr>
-<td width="50%" valign="top">
+<td width="33%" valign="top">
 
-### 🎓 CSE Advising Portal
-An advising portal I built for my university department to help students plan their courses.
+### 🚁 AI Rescue Drone
+Autonomous drone using computer vision and thermal imaging to detect survivors with real-time GPS.
 
-🔗 **Live:** [cse-advising.vercel.app](https://cse-advising.vercel.app)<br/>
-**Tech:** Next.js · Vercel
-
-</td>
-<td width="50%" valign="top">
-
-### 🚁 AI-Powered Rescue Drone
-Autonomous rescue drone using AI, computer vision and thermal imaging for survivor detection and real-time GPS localization.
-
-**Tech:** Python · C++ · OpenCV
+<sub>Python · C++ · OpenCV</sub>
 
 </td>
-</tr>
-<tr>
-<td width="50%" valign="top">
+<td width="33%" valign="top">
 
 ### 🧠 MSSIE
-**Mashreq Social Signal Intelligence Engine.** Detects misinformation and sentiment shifts through AI-driven analysis with privacy-focused monitoring.
+AI-driven system that spots misinformation and sentiment shifts with privacy-focused monitoring.
 
-**Tech:** C++ · JavaScript · AI
-
-</td>
-<td width="50%" valign="top">
-
-### 🛒 Custom E-Commerce Platform
-Full-stack store with authentication, a shopping cart, REST APIs and a scalable backend.
-
-**Tech:** Next.js · React · Node.js · PostgreSQL
+<sub>C++ · JavaScript · AI</sub>
 
 </td>
-</tr>
-<tr>
-<td width="50%" valign="top">
+<td width="33%" valign="top">
 
-### 📚 Uni Tracker <sub>`in progress`</sub>
-Self-hostable student dashboard for to-dos, reminders, grades and GPA, with Google Calendar and Gmail integration.
+### 🛒 E-Commerce Platform
+Full-stack store with auth, cart, REST APIs and a scalable backend.
 
-**Tech:** Supabase · Postgres RLS · Google OAuth · Vercel
-
-</td>
-<td width="50%" valign="top">
-
-### ⚡ SNN Research <sub>`research`</sub>
-Comparing AI models for temperature forecasting, including spiking neural networks across signal filters and weight/data quantization levels.
-
-**Tech:** Python · snnTorch · Keras · TFLite
+<sub>Next.js · React · Node.js · PostgreSQL</sub>
 
 </td>
 </tr>
 </table>
-
----
-
-## 📡 Community & Hardware
-
-- 🎮 **IoT & Games:** an AUS IoT Club reel series explaining CS concepts through video games (logic gates with *Zelda*, operating systems with *Overcooked*)
-- 🔑 **Interactive Keychain Workshop:** hands-on session where members build pocket gadgets with an ESP32-C3, an OLED screen and a rechargeable battery
-- 🕹️ **ESP32 Game Controller** <sub>`in progress`</sub>: an interactive game where an ESP32 sends commands to a laptop over WiFi/Bluetooth
 
 ---
 
@@ -155,27 +112,25 @@ Comparing AI models for temperature forecasting, including spiking neural networ
 
 ---
 
-## ⚡ Goals & Certifications
-
 <table>
 <tr>
-<td width="60%" valign="top">
+<td width="50%" valign="top">
 
-**🎯 Goals**
+### ⚡ Goals
 - Build impactful real-world software
-- Strengthen software engineering fundamentals
+- Strengthen engineering fundamentals
 - Gain hands-on cybersecurity experience
 - Contribute to open source
-- Land a software engineering / security internship
+- Land a software engineering internship
 
 </td>
-<td width="40%" valign="top">
+<td width="50%" valign="top">
 
-**🏅 Certifications**
+### 🏅 Certifications
 - Cisco: Introduction to Cybersecurity
 
-**🗣️ Languages**
-- Arabic · English
+### ✨ Fun Fact
+I enjoy understanding how systems work under the hood and turning ideas into production-ready software.
 
 </td>
 </tr>
